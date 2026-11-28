@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "agent-kit-ui",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["packages/cli/bin/agent-kit.js", "ui", "--no-open", "--port", "5231"],
+      "port": 5231
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "agent-kit-workspace",
+  "private": true,
+  "packageManager": "pnpm@12.18.0",
+  "scripts": {
+    "build": "pnpm --filter @marrviin/agent-kit-web build && pnpm --filter @marrviin/agent-kit build",
+    "build:cli": "pnpm --filter @marrviin/agent-kit build",
+    "build:web": "pnpm --filter @marrviin/agent-kit-web build",
+    "dev:web": "pnpm --filter @marrviin/agent-kit-web dev",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm --filter @marrviin/agent-kit test",
+    "ui": "pnpm --filter @marrviin/agent-kit ui"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
